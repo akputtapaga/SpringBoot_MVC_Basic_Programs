@@ -1,0 +1,38 @@
+package com.akputtapaga.controller;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+
+import com.akputtapaga.binding.Student;
+
+@Controller
+public class StudentController {
+
+	@GetMapping("/")
+	private String loadForm(Model model) {
+		
+		List<String> coursesList = new ArrayList<>();
+		coursesList.add("Java");
+		coursesList.add("Python");
+		coursesList.add("GO");
+		coursesList.add("DevOps");
+
+		List<String> timingsList = new ArrayList<>();
+		timingsList.add("Morning");
+		timingsList.add("Afternoon");
+		timingsList.add("Evening");	
+		
+		Student student = new Student();
+		
+		model.addAttribute("courses", coursesList);
+		model.addAttribute("timings", timingsList);
+		model.addAttribute("student", student);
+		
+		
+		return "index";
+	}
+}

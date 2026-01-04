@@ -1,0 +1,17 @@
+package com.akputtapaga.PathController;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.servlet.ModelAndView;
+
+@Controller
+public class PathParameters {
+
+	@GetMapping("/pathParam/{name}/{age}")
+	public ModelAndView pathParams(Integer age, String name ) {
+		ModelAndView mav = new ModelAndView();
+		mav.addObject("msg", "I am "+name+" and i am "+age+" years old");
+		mav.setViewName("index");
+		return mav;
+	}
+}

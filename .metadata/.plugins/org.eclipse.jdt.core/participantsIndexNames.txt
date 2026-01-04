@@ -1,0 +1,15 @@
+INDEX VERSION 1.134
+C:\JavaFullStack\Backend\Spring_Boot\SpringBoot_MVC\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1821706840.index
+\01_Spring_MVC_JSP_App\src\main\java
+C:\JavaFullStack\Backend\Spring_Boot\SpringBoot_MVC\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1607922693.index
+\01_Spring_MVC_App-01\src\main\java
+C:\JavaFullStack\Backend\Spring_Boot\SpringBoot_MVC\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2268472483.index
+\02_Spring_MVC_ReqParameters\src\main\java
+C:\JavaFullStack\Backend\Spring_Boot\SpringBoot_MVC\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1527400378.index
+\05_Spring_MVC_Student_Reg_App\src\main\java
+C:\JavaFullStack\Backend\Spring_Boot\SpringBoot_MVC\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2352761811.index
+\01_Spring_MVC_APP\src\main\java
+C:\JavaFullStack\Backend\Spring_Boot\SpringBoot_MVC\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\945114426.index
+\04_Spring_MVC_Form_App\src\main\java
+C:\JavaFullStack\Backend\Spring_Boot\SpringBoot_MVC\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\532828618.index
+\03_Spring_MVC_PathParameters\src\main\java

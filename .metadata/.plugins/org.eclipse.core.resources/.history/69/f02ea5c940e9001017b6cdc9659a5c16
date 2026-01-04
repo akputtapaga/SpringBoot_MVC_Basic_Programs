@@ -1,0 +1,27 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Students Details</title>
+</head>
+<body>
+	<h3>Students Table</h3>
+	<table border="1">
+		<thead>
+			<tr>
+				<th>S.No</th>
+				<th>Name</th>
+				<th>Email</th>
+				<th>Gender</th>
+				<th>Course</th>
+				<th>Timings</th>
+			</tr>
+			
+		</thead>
+		<tbody></tbody>
+	</table>
+	<a href="/">Add New Student</a>
+</body>
+</html>
